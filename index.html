@@ -5,16 +5,21 @@
     <meta charset="utf-8">
     <style>
         body {
-            background: #0d1117;      /* тёмный фон */
-            color: #c9d1d9;           /* светлый текст */
-            font-family: monospace;   /* шрифт как в терминале */
+            background: #0d1117;
+            color: #c9d1d9;
+            font-family: monospace;
             padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
         }
         h1 {
-            color: #58a6ff;           /* синий заголовок */
-        }
-        a {
             color: #58a6ff;
+            font-size: 2.5em;
+            margin-bottom: 0;
+        }
+        .subtitle {
+            color: #8b949e;
+            margin-top: 5px;
         }
         .card {
             background: #161b22;
@@ -23,19 +28,59 @@
             margin: 20px 0;
             border-radius: 8px;
         }
+        .card h2 {
+            color: #58a6ff;
+            margin-top: 0;
+        }
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .tag {
+            display: inline-block;
+            background: #21262d;
+            color: #8b949e;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            margin-right: 5px;
+        }
+        .footer {
+            color: #8b949e;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
     </style>
 </head>
 <body>
     <h1>Phantom_Echo_00</h1>
-    <p>Учу Python, OSINT, Linux. Мне 15 лет.</p>
+    <p class="subtitle">Учу Python, OSINT, Linux. Мне 15 лет.</p>
 
     <div class="card">
-        <h2>Проекты</h2>
-        <ul>
-            <li><a href="https://github.com/egorzajcew1204-code">GitHub</a></li>
-        </ul>
+        <h2>🛡️ net.py</h2>
+        <p>OSINT-скрипт: проверяет ники на GitHub через API, сохраняет результаты в JSON.</p>
+        <p>
+            <span class="tag">Python</span>
+            <span class="tag">requests</span>
+            <span class="tag">JSON</span>
+        </p>
+        <a href="https://github.com/egorzajcew1204-code">Смотреть на GitHub →</a>
     </div>
 
-    <p>Сделано с ❤️ на Termux</p>
+    <div class="card">
+        <h2>🐍 anime_girl.py</h2>
+        <p>Терминальная «аниме-девушка»: ASCII-арт, цвета, случайные приветствия и похвала.</p>
+        <p>
+            <span class="tag">Python</span>
+            <span class="tag">ASCII</span>
+            <span class="tag">Termux</span>
+        </p>
+        <a href="https://github.com/egorzajcew1204-code">Смотреть на GitHub →</a>
+    </div>
+
+    <p class="footer">Сделано с ❤️ на Termux</p>
 </body>
 </html>
